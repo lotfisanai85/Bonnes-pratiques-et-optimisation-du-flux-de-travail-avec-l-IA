@@ -1,0 +1,7 @@
+Fix layout bugs in this pricing card. 
+Correct HTML errors and CSS issues.
+Improve spacing and alignment.
+Make the button interactive.
+Refactor it into a reusable JavaScript function:
+createPricingCard(title, price, features).
+Use clean, modern CSS and ensure it is reusable.
